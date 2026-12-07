@@ -12,7 +12,7 @@ I have been an Institute TA for the following courses:
 * Optimization, Spring 2024
 * Systems theory, Autumn 2024
 * Signals and systems, Spring 2025
-* Active vibration control, Autumn 2025 (Ongoing)
+* Active vibration control, Autumn 2025 
 
 I have also conducted workshops as a part of my PMRF TA duties:
 * Python for engineers

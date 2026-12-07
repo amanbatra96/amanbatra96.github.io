@@ -2,65 +2,172 @@
   type: map
   contents:
     - name: Full Name
-      value: Aman Batra
+      value: Aman S Batra
+    - name: Email
+      value: <a href="mailto:abatra19620@iitb.ac.in">abatra19620@iitb.ac.in</a>
+    - name: Website
+      value: <a href="https://amanbatra96.github.io">amanbatra96.github.io</a>
     - name: Languages
       value: English, Hindi
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
+    - title: PhD, Systems and Control Engineering
       institution: IIT Bombay, Mumbai
-      year: 12.2021 - Ongoing
+      year: 12.2021 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
+        - "Thesis: Control of Flexible Structures (Advisor: Prof. Vivek Natarajan)"
+        - CPI 8.82/10
+    - title: Dual Degree (B.Tech. + M.Tech.), Mechanical Engineering
+      institution: IIT Kharagpur, Kharagpur
+      year: 07.2014 - 07.2019
+      description:
+        - CPI 8.31/10
+
+- title: Research
+  type: time_table
+  contents:
+    - title: Motion Planning and Approximate Controllability of a Flexible Robotic Manipulator
+      institution: Centre for Systems and Control, IIT Bombay (funded by ANRF)
+      year: 2021 - Present
+      description:
+        - Modeled a single-axis flexible Cartesian robot as a moving cantilever beam with a tip-mass (coupled PDE–ODE).
+        - Extended the generating functions approach to flatness-based control to plan state-to-state transfers, and proved approximate controllability using a Riesz basis of eigenfunctions.
+        - Validated the inputs on semi-discretized and FEM models in MATLAB/Simulink.
+        - title: Built and ran the experimental prototype
           contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: BTech + MTech (Dual Degree)
-      institution: IIT Khragpur, Kharagpur
-      year: 2014 - 2019
+            - Fabricated mounting interfaces using CAD and rapid prototyping.
+            - Programmed a Raspberry Pi (Python, pigpio) to generate hardware-timed pulse trains for a VFD-driven PMSM linear axis.
+            - Estimated parameters from IMU data using FFT, and tracked the tip-mass with image segmentation and a laser sensor.
+    - title: Control of a Spacecraft with Asymmetric Flexible Solar Panels
+      institution: Centre for Systems and Control, IIT Bombay (funded by URSC, ISRO)
       description:
-        - Description 1.
-        - Description 2.
+        - Modeled a planar satellite as a rigid hub coupled to asymmetric flexible solar panels.
+        - Designed flatness-based motion planning for reorientation without residual vibration, validated in Simulink and Simscape Multibody.
+        - Built a PMSM and harmonic-drive setup controlled by NI CompactRIO (LabVIEW).
+    - title: Motion Planning for a Nonlinear Heat Equation
+      institution: Centre for Systems and Control, IIT Bombay
+      description:
+        - Designed a fixed-point iterative scheme that computes the input for a heat equation with polynomial nonlinearity via a sequence of linear time-varying problems.
+    - title: Semi-Discretization and Motion Planning of an Euler–Bernoulli Beam
+      institution: Centre for Systems and Control, IIT Bombay
+      description:
+        - Derived finite-difference semi-discretizations and proved convergence of their solutions and flatness-based inputs to those of the PDE.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Scientist/Engineer 'SC'
-      institution: Vikram Sarabhai Space Center, ISRO
-      year: 2019 - 2021
+    - title: "Scientist/Engineer 'SC'"
+      institution: Vikram Sarabhai Space Centre, ISRO
+      year: 07.2019 - 01.2022
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
+        - Control Actuation Systems, Quality Division for Mechanical Systems.
+        - Evaluated electromechanical and electrohydraulic launch vehicle actuators in system- and vehicle-level tests.
+        - Modeled friction, backlash and saturation nonlinearities of electromechanical actuators.
+        - Automated test-data analysis, including Bode plots computed from time-domain data via FFT.
+        - Carried out FMECA and Fault Tree Analysis of actuation systems.
+    - title: Intern
+      institution: Bosch Limited, Bengaluru
+      year: 05.2018 - 07.2018
+      description:
+        - Optimized plunger part allocation on production machines using a genetic algorithm.
+    - title: Intern
+      institution: Agnext Technologies, Mohali
+      year: 05.2017 - 06.2017
+      description:
+        - Detected farm boundaries, crop lodging and plant counts from drone images; computed NDVI and classified land cover.
 
-- title: Open Source Projects
+- title: Publications
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Motion planning for a spacecraft in planar motion with asymmetric and flexible solar panels
+      institution: A. Batra, S. Sahoo, D. Mewada, H. Joglekar, V. Natarajan
+      year: In preparation
+    - title: Motion planning and approximate controllability of a moving cantilever beam with a tip-mass
+      institution: S. Chatterjee, A. Batra, V. Natarajan
+      year: Under review
+      description: Automatica (preprint <a href="https://arxiv.org/abs/2604.10750">arXiv:2604.10750</a>)
+    - title: Semi-discretization of a Euler–Bernoulli beam and its application to motion planning
+      institution: S. Chatterjee, A. Batra, V. Natarajan
+      year: 2025
+      description: IEEE Access, vol. 13, <a href="https://doi.org/10.1109/ACCESS.2025.3537830">doi:10.1109/ACCESS.2025.3537830</a>
+    - title: Output consensus in a heterogeneous leader-follower multi-agent system with input and communication delays
+      institution: V. K. Singh, A. Batra, V. Natarajan
+      year: 2022
+      description: 8th Indian Control Conference (ICC), Chennai, pp. 49–54
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: Teaching Assistant
+      institution: IIT Bombay
+      year: 12.2021 - 12.2025
+      description: Signals and Systems, Systems Theory, Active Vibration Control
+    - title: Course Content Reviewer
+      institution: Swayam Prabha, Ministry of Education
+      year: 12.2024 - 12.2025
+      description: Prepared and reviewed lectures on Linear Systems Theory for the DTH education initiative.
+    - title: Python Programming Instructor (Online)
+      institution: Private colleges, Nagpur
+      year: 12.2021 - 12.2025
+      description: Designed and ran a 50-hour Python course on three occasions.
+
+- title: Positions of Responsibility
+  type: time_table
+  contents:
+    - title: Lab In-charge
+      institution: Continuum Dynamics and Control Lab, IIT Bombay
+      year: 07.2023 - 07.2025
+      description:
+        - Set up the hardware lab and managed four interns and two JRFs building its experimental setups.
+        - Exhibited the lab's work at TechConnect 2023 and 2024; presented it to the Chief of Defence Staff (India) in 2025.
+    - title: Suspension and Brake Team Head, Team Mentor
+      institution: TeamKART (Formula Student), IIT Kharagpur
+      year: 07.2016 - 07.2019
+      description:
+        - Led subsystem design, fabrication, budget and vendors, and its BOM and cost report at Formula Bharat.
+        - Designed the wheel hub (SolidWorks, ANSYS fatigue analysis), set suspension geometry by kinematic synthesis, and fitted the Pacejka tire model to test data.
 
 - title: Honors and Awards
   type: time_table
   contents:
     - year: 2022
       items:
-        - PMRF
+        - Prime Minister's Research Fellowship (PMRF)
+
+- title: Workshops
+  type: time_table
+  contents:
+    - title: NCM Workshop on Navier–Stokes Equations
+      institution: IISER Kolkata
+      year: 05.2025 - 06.2025
+    - title: NCM Workshop on Control Theory for PDEs
+      institution: IISER Thiruvananthapuram
+      year: 12.2023
+
+- title: Technical Skills
+  type: map
+  contents:
+    - name: Control
+      value: Model-based control, flatness-based motion planning, PDE and state-space modeling
+    - name: Embedded and Vision
+      value: Raspberry Pi, NI CompactRIO, PMSM–VFD drives, image processing
+    - name: Software
+      value: Python, MATLAB, Simulink, Simscape Multibody, LabVIEW, SolidWorks, ANSYS
 
 - title: Academic Interests
   type: nested_list
   contents:
     - title: Control Theory
       items:
-        - Control of PDE.
+        - Control of PDEs and flexible structures.
+        - Flatness-based motion planning.
+        - Controllability of coupled PDE–ODE systems.
         - Nonlinear control.
+    - title: Numerics
+      items:
+        - Semi-discretization and convergence of PDE approximations.
 
 - title: Other Interests
   type: list
