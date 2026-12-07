@@ -2,12 +2,12 @@
 layout: book-review
 title: Tuesdays with Morrie
 author: Mitch Albom
-cover: # assets/img/book_covers/tuesdays_with_morrie.jpg
-olid: # Open Library work ID, e.g. OLxxxxxW
-isbn:
+cover:
+olid: OL1822313W
+isbn: 9780767905923
 categories: memoir non-fiction
 tags:
-buy_link:
+buy_link: https://openlibrary.org/isbn/9780767905923
 date: 2026-12-07
 started:
 finished:

@@ -2,12 +2,12 @@
 layout: book-review
 title: Annihilation of Caste
 author: B. R. Ambedkar
-cover: # assets/img/book_covers/annihilation_of_caste.jpg
+cover:
 olid:
-isbn:
+isbn: 9788189059637
 categories: non-fiction politics history
 tags:
-buy_link:
+buy_link: https://openlibrary.org/isbn/9788189059637
 date: 2026-12-07
 started:
 finished:
