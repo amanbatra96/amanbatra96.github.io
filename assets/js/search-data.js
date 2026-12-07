@@ -23,13 +23,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
         },{id: "nav-cv",
           title: "cv",
           description: "",
@@ -58,7 +51,42 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "news-a-simple-inline-announcement",
+            },{id: "books-annihilation-of-caste",
+          title: 'Annihilation of Caste',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/annihilation_of_caste/";
+            },},{id: "books-flatland-a-romance-of-many-dimensions",
+          title: 'Flatland: A Romance of Many Dimensions',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/flatland/";
+            },},{id: "books-masala-lab-the-science-of-indian-cooking",
+          title: 'Masala Lab: The Science of Indian Cooking',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/masala_lab/";
+            },},{id: "books-nonlinear-dynamics-and-chaos",
+          title: 'Nonlinear Dynamics and Chaos',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/nonlinear_dynamics_and_chaos/";
+            },},{id: "books-the-selfish-gene",
+          title: 'The Selfish Gene',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_selfish_gene/";
+            },},{id: "books-the-three-body-problem",
+          title: 'The Three-Body Problem',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_three_body_problem/";
+            },},{id: "books-tuesdays-with-morrie",
+          title: 'Tuesdays with Morrie',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/tuesdays_with_morrie/";
+            },},{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
           section: "News",},{id: "news-a-long-announcement-with-details",
