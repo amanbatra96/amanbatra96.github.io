@@ -13,5 +13,5 @@ started:
 finished:
 released: 1884
 stars:
-status: Want to Read
+status: queued
 ---

@@ -13,7 +13,7 @@ started:
 finished:
 released: 2020
 stars:
-status: Finished
+status: reading
 ---
 
 Thoughts on the book go here.

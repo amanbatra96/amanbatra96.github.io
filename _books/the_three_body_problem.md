@@ -13,5 +13,5 @@ started:
 finished:
 released: 2008
 stars:
-status: Want to Read
+status: queued
 ---

@@ -13,7 +13,7 @@ started:
 finished:
 released: 1976
 stars:
-status: Reading
+status: reading
 ---
 
 Partially read. Notes so far go here.

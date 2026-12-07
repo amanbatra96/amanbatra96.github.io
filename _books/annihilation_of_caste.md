@@ -13,7 +13,7 @@ started:
 finished:
 released: 1936
 stars:
-status: Finished
+status: finished
 ---
 
 Thoughts on the book go here.

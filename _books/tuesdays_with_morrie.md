@@ -13,7 +13,7 @@ started:
 finished:
 released: 1997
 stars:
-status: Finished
+status: finished
 ---
 
 Thoughts on the book go here.
