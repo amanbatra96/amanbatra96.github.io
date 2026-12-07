@@ -2,7 +2,7 @@
 layout: book-review
 title: The Selfish Gene
 author: Richard Dawkins
-cover:
+cover: assets/img/book_covers/the_selfish_gene.jpg
 olid: OL1966503W
 isbn: 9780198788607
 categories: non-fiction science biology

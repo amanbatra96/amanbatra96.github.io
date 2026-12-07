@@ -2,7 +2,7 @@
 layout: book-review
 title: Tuesdays with Morrie
 author: Mitch Albom
-cover:
+cover: assets/img/book_covers/tuesdays_with_morrie.jpg
 olid: OL1822313W
 isbn: 9780767905923
 categories: memoir non-fiction

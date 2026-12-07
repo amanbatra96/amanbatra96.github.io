@@ -2,7 +2,7 @@
 layout: book-review
 title: "Flatland: A Romance of Many Dimensions"
 author: Edwin A. Abbott
-cover:
+cover: assets/img/book_covers/flatland.jpg
 olid: OL118388W
 isbn:
 categories: fiction classics mathematics

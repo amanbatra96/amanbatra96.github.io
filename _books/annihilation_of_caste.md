@@ -2,7 +2,7 @@
 layout: book-review
 title: Annihilation of Caste
 author: B. R. Ambedkar
-cover:
+cover: assets/img/book_covers/annihilation_of_caste.jpg
 olid:
 isbn: 9788189059637
 categories: non-fiction politics history

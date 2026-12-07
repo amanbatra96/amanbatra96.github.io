@@ -2,7 +2,7 @@
 layout: book-review
 title: "Masala Lab: The Science of Indian Cooking"
 author: Krish Ashok
-cover:
+cover: assets/img/book_covers/masala_lab.jpg
 olid: OL24316238W
 isbn: 9780143451372
 categories: non-fiction science food

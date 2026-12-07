@@ -2,7 +2,7 @@
 layout: book-review
 title: Nonlinear Dynamics and Chaos
 author: Steven H. Strogatz
-cover:
+cover: assets/img/book_covers/nonlinear_dynamics_and_chaos.jpg
 olid:
 isbn: 9780813349107
 categories: non-fiction mathematics textbook
